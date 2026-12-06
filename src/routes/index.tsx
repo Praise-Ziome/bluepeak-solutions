@@ -5,10 +5,10 @@ import logo from "@/assets/bluepeak_logo.jpg.asset.json";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "BluePeak Solutions | IT & Digital Services in Kariba" },
-      { name: "description", content: "Computer support, Wi-Fi and networking, business websites, printing and document services in Kariba." },
+      { title: "BluePeak Solutions | IT & Digital Services" },
+      { name: "description", content: "Computer support, Wi-Fi and networking, business websites, printing and document services." },
       { property: "og:title", content: "BluePeak Solutions | Technology Made Accessible" },
-      { property: "og:description", content: "Computer support, networking, websites and printing services in Kariba." },
+      { property: "og:description", content: "Computer support, networking, websites and printing services." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -52,7 +52,7 @@ function Index() {
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 md:grid-cols-[1.2fr_1fr]">
           <div>
             <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-silver/25 px-3 py-1 text-xs font-semibold tracking-widest text-silver uppercase">
-              <MapPin className="h-3.5 w-3.5" /> Kariba, Zimbabwe
+              <MapPin className="h-3.5 w-3.5" /> Serving clients across Zimbabwe
             </p>
             <h1 className="font-display text-5xl leading-[1.05] font-extrabold tracking-tight text-silver-soft md:text-7xl">
               Technology <span className="text-silver-shine">made accessible.</span>
@@ -116,14 +116,14 @@ function Index() {
             <ContactCard href={WA2} icon={MessageCircle} label="WhatsApp" value="+263 77 684 0680" />
             <ContactCard href={`mailto:${EMAIL}`} icon={Mail} label="Email" value={EMAIL} />
           </div>
-          <p className="mt-8 flex items-center gap-2 text-silver"><MapPin className="h-4 w-4" /> Based in Kariba</p>
+          <p className="mt-8 flex items-center gap-2 text-silver"><MapPin className="h-4 w-4" /> Serving clients across Zimbabwe</p>
         </div>
       </section>
 
       <footer className="border-t border-border">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-6 py-8 text-sm text-muted-foreground md:flex-row">
           <span className="font-display font-semibold text-foreground">BluePeak Solutions</span>
-          <span>Technology Made Accessible · Kariba</span>
+          <span>Technology Made Accessible</span>
         </div>
       </footer>
     </div>
