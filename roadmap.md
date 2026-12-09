@@ -1,5 +1,6 @@
 # Current tasks
 
-- [ ] Redesign five BluePeak service flyers and verify every service and contact line.
-- [ ] Improve contrast on four Starlink flyers; use the new Karoi and Chinhoyi contacts.
-- [ ] Check all nine flyers and add revised versions to their existing Files collections.
+- [x] Redesign five BluePeak service flyers and verify every service and contact line.
+- [x] Improve contrast on four Starlink flyers; use the new Karoi and Chinhoyi contacts.
+- [x] Check all nine flyers and add revised versions to their existing Files collections.
+- [x] Create matching T-shirt front, back, and cap artwork with printable files and placement previews.
