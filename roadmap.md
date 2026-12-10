@@ -4,3 +4,5 @@
 - [x] Improve contrast on four Starlink flyers; use the new Karoi and Chinhoyi contacts.
 - [x] Check all nine flyers and add revised versions to their existing Files collections.
 - [x] Create matching T-shirt front, back, and cap artwork with printable files and placement previews.
+
+- [x] Prepare and visually check a one-page Microsoft 365 quotation with the approved US$850 fee and clear payment terms.
