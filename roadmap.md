@@ -6,3 +6,4 @@
 - [x] Create matching T-shirt front, back, and cap artwork with printable files and placement previews.
 
 - [x] Prepare and visually check a one-page Microsoft 365 quotation with the approved US$850 fee and clear payment terms.
+- [x] Prepare and check Sazuva Management Services’ one-page Zoho Mail quotation using the supplied cost breakdown.
