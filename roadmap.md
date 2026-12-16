@@ -9,3 +9,7 @@
 - [x] Prepare and check Sazuva Management Services’ one-page Zoho Mail quotation using the supplied cost breakdown.
 - [x] Create and inspect seven day-specific BluePeak greeting flyers in navy and silver, then group them in Files.
 - [x] Create and inspect editable Zoho Mail quotation SVGs for one owner, with reusable payment terms.
+
+- [ ] Create eight festive service flyers with separate lodge and boat campaigns.
+- [ ] Write matching captions with US$10 referral rewards only in captions.
+- [ ] Inspect all flyers and package the set in Files.
